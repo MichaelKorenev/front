@@ -1,0 +1,130 @@
+/**
+ * =====================================
+ *         AI ZOO MONITORING SYSTEM
+ * =====================================
+ * 
+ * Project: AI Assistant for Zoo Keepers
+ * Type: Professional Monitoring Dashboard
+ * 
+ * DESIGN PHILOSOPHY
+ * -----------------
+ * Core Principle: Trust through clarity and precision
+ * Design Style: Professional Scientific Interface
+ * Emotion Goal: Confidence and reliability for wildlife care
+ * 
+ * VISUAL LANGUAGE
+ * ----------------
+ * Primary Focus: Data clarity and quick decision-making
+ * Hierarchy: Critical alerts > current observations > historical data
+ * Whitespace: Clean breathing room for complex information
+ * 
+ * COLOR SYSTEM
+ * -------------
+ * Primary: 142 76% 36% - Nature green for positive states
+ * Secondary: 25 95% 53% - Alert orange for warnings
+ * Accent: 217 91% 60% - Information blue for data
+ * Critical: 0 84% 60% - Alert red for urgent situations
+ * 
+ * TYPOGRAPHY
+ * ----------
+ * Display: Clean sans-serif for headers and data
+ * Body: Readable text for observations
+ * Scale: Clear hierarchy for scientific data
+ * 
+ * INTERACTIONS
+ * ------------
+ * Feedback: Immediate confirmation for critical actions
+ * Transitions: 200ms for smooth professional feel
+ * States: Complete coverage for all monitoring scenarios
+ * 
+ * ACCESSIBILITY
+ * -------------
+ * Contrast: WCAG AA for all text/background combinations
+ * Focus: Clear indicators for keyboard navigation
+ * Motion: Respects user preferences
+ * ====================================
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 142 12% 95%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 142 12% 89%;
+    --input: 142 12% 89%;
+    --ring: 142 76% 36%;
+    --chart-1: 142 76% 36%;
+    --chart-2: 25 95% 53%;
+    --chart-3: 217 91% 60%;
+    --chart-4: 270 95% 75%;
+    --chart-5: 35 91% 65%;
+    --radius: 0.5rem
+  ;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%}
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%
+  ;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%}
+}
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
